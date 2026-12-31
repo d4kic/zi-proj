@@ -39,7 +39,7 @@ namespace zi_projekat.Algoritmi
                 input += 'X';
 
             var result = new StringBuilder();
-            for (int i = 0; i < input.Length; i += 2)
+            for (int i = 0; i < input.Length; i+=2)
             {
                 int a = Alphabet.IndexOf(input[i]);
                 int b = Alphabet.IndexOf(input[i + 1]);
@@ -57,7 +57,7 @@ namespace zi_projekat.Algoritmi
                 throw new Exception("Neparan broj karaktera.");
 
             var result = new StringBuilder();
-            for (int i = 0; i < input.Length; i += 2)
+            for (int i = 0; i < input.Length; i+=2)
             {
                 int a = upperRight.IndexOf(input[i]);
                 int b = lowerLeft.IndexOf(input[i + 1]);
